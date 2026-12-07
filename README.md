@@ -19,7 +19,7 @@ The model and the dataset are stored with [Git LFS](https://git-lfs.com/). Insta
 
 ```bash
 git lfs install
-git clone https://gitlab.com/fireball3473/brain-tumor-detector.git
+git clone https://gitlab.com/pleawind/brain-tumor-detector.git
 ```
 
 Install the dependencies:
